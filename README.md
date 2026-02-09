@@ -1,5 +1,5 @@
 # TabStore - Chrome Sekme Yönetim Uzantısı
-
+![Oyun Menüsü](assets/main.png)
 TabStore, Chrome kullanıcılarının açık sekmelerini hızlı ve kolay bir şekilde yönetmelerine yardımcı olan bir uzantıdır. Sekmeleri kaydedebilir, açabilir, silebilir ve JSON olarak dışa aktarabilirsiniz. Dark mode ve basit bir kullanıcı arayüzü ile sekmelerinizi daha düzenli hale getirin.
 
 ---
