@@ -1,48 +1,47 @@
-# tab-store-extension
+# TabStore - Chrome Sekme Yönetim Uzantısı
 
-This template should help get you started developing with Vue 3 in Vite.
+TabStore, Chrome kullanıcılarının açık sekmelerini hızlı ve kolay bir şekilde yönetmelerine yardımcı olan bir uzantıdır. Sekmeleri kaydedebilir, açabilir, silebilir ve JSON olarak dışa aktarabilirsiniz. Dark mode ve basit bir kullanıcı arayüzü ile sekmelerinizi daha düzenli hale getirin.
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Özellikler
 
-## Recommended Browser Setup
+- Tüm sekmeleri tek tıkla kaydetme
+- Kaydedilmiş sekmeleri listeleme
+- Sekmeleri açma veya silme
+- Sekmeleri JSON olarak dışa aktarma
+- Dark / Light mod desteği
+- Sekme gruplama (yakında geliyor)
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+---
 
-## Type Support for `.vue` Imports in TS
+## Kurulum
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+### 1. Kaynak Koddan Yükleme (Geliştirici Modu)
+1. Chrome'u açın ve `chrome://extensions/` sayfasına gidin.
+2. Sağ üstten **Geliştirici modu**'nu açın.
+3. **Paketlenmemiş uzantı yükle** seçeneğine tıklayın.
+4. Proje klasörünü seçin (manifest.json ve src dosyaları ile birlikte).
+5. Uzantı tarayıcınıza yüklenecektir.
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### 2. Chrome Web Mağazası (Yakında)
+- Uzantı yayınlandıktan sonra mağazadan kolayca yükleyebilirsiniz.
 
-## Project Setup
+---
 
-```sh
-npm install
-```
+## Kullanım
 
-### Compile and Hot-Reload for Development
+1. Uzantıyı açın.
+2. Sekmeleriniz otomatik olarak listelenecek.
+3. Sekmeyi açmak için 🔗 simgesine tıklayın.
+4. Sekmeyi silmek için ❌ simgesine tıklayın.
+5. Tüm sekmeleri kaydetmek için **+ Tüm Sekmeleri Kaydet** butonuna tıklayın.
+6. Ayarlar menüsünden **Tema Değiştir** ve **Export JSON** işlemlerini gerçekleştirebilirsiniz.
 
-```sh
-npm run dev
-```
+---
 
-### Type-Check, Compile and Minify for Production
+## İzinler ve Gizlilik
 
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+TabStore sadece sekmele

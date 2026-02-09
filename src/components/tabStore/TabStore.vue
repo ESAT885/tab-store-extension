@@ -2,7 +2,7 @@
 import { ref, onMounted, watch } from 'vue'
 import TabHeader from './TabHeader.vue'
 import TabList from './TabList.vue'
-
+import TabListGroup from './TabListGroup.vue'
 type SavedTab = {
   url: string
   title: string
@@ -68,8 +68,7 @@ function selectTab(tabNumber: number) {
 </script>
 
 <template>
-  <div
-    class="relative w-[460px] p-4 font-sans transition-colors duration-300 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-2xl shadow-lg">
+  <div class="relative w-[460px] p-4 font-sans transition-colors duration-300 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 rounded-2xl shadow-lg">
 
     <TabHeader :tabsLength="tabs.length" :toggleDark="toggleDark" :exportJSON="exportJSON" />
 
@@ -89,6 +88,9 @@ function selectTab(tabNumber: number) {
         </button>
       </div>
     </div>
-
+    <div v-show="selectedTab === 2">
+      <p class="p-4 text-center text-gray-400 dark:text-gray-500 opacity-70">
+        Sekme gruplama özelliği yakında geliyor 🚧</p>
+    </div>
   </div>
 </template>

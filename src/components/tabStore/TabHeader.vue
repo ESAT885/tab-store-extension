@@ -22,9 +22,9 @@ const props = defineProps<{
       </label>
       <ul tabindex="0"
         class="dropdown-content menu p-2 shadow-lg bg-base-100 rounded-box w-52 border border-gray-200 dark:border-gray-700">
-        <li><a @click="props.toggleDark" class="hover:bg-indigo-100 dark:hover:bg-indigo-800 transition">Tema Değiştir</a></li>
+        <!-- <li><a @click="props.toggleDark" class="hover:bg-indigo-100 dark:hover:bg-indigo-800 transition">Tema Değiştir</a></li> -->
         <li><a @click="props.exportJSON" class="hover:bg-indigo-100 dark:hover:bg-indigo-800 transition">Export JSON</a></li>
-        <li><a class="hover:bg-indigo-100 dark:hover:bg-indigo-800 transition">Hakkında v1.0</a></li>
+        <!-- <li><a class="hover:bg-indigo-100 dark:hover:bg-indigo-800 transition">Hakkında v1.0</a></li> -->
       </ul>
     </div>
   </header>
